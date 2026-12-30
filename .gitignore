@@ -1,0 +1,9 @@
+# Never commit actual capture/hash/crack artifacts — notes and commands only
+*.cap
+*.pcap
+*.pcapng
+*.hc22000
+*.hccapx
+*.hash
+*.potfile
+cracked_passwords.txt
